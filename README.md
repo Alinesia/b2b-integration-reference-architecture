@@ -17,7 +17,8 @@ flowchart LR
     EDI["Partner EDI"] --> PARSER["EDI Translator"]
     GW --> WORKER["Idempotent Worker"]
     PARSER --> BUS["Event Bus"]
-    WORKER <--> BUS
+    WORKER --> BUS
+    BUS --> WORKER
     WORKER --> CORE["ERP & Data Lake"]
 ```
 
