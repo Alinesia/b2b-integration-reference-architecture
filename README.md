@@ -3,7 +3,7 @@
 ## Executive Summary
 Cloud-native, event-driven integration blueprint for global Consumer Packaged Goods (CPG/FMCG) order-to-cash operations across multinational supply chains.
 
-* **Lead Time Reduction:** Cut 1P supplier onboarding from 90 to 30 days (-67%).
+* **Lead Time Reduction:** Cut 1P vendors onboarding from 90 to 30 days (-67%).
 * **Regional Adoption:** Delivered +1,100 bps YoY growth in B2B electronic integration.
 * **Peak Resilience:** Zero-data-loss messaging for high-volume seasonal retail surges.
 
